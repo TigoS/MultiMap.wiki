@@ -712,25 +712,25 @@ bool setEquals = map.SetEquals(otherMap);
 
 ## Testing
 
-See [Testing](./Testing.md) for the full unit test details.
+See [Testing](https://github.com/TigoS/MultiMap/wiki/Testing) for the full unit test details.
 
 ## Benchmarks
 
-See [Benchmarks](./Benchmarks.md) for the full benchmark details.
+See [Benchmarks](https://github.com/TigoS/MultiMap/wiki/Benchmarks) for the full benchmark details.
 
 ## Migration Guide
 
-See [MigrationGuide](./MigrationGuide.md) for the full migration guide.
+See [MigrationGuide](https://github.com/TigoS/MultiMap/wiki/Migration Guide) for the full migration guide.
 
 ## Release Notes
 
-See [ReleaseNotes](./ReleaseNotes.md) for the full version history.
+See [ReleaseNotes](https://github.com/TigoS/MultiMap/wiki/Release Notes) for the full version history.
 
 ## License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
-See [LICENSE](https://github.com/TigoS/MultiMap?tab=MIT-1-ov-file) for details.
+See [LICENSE](https://github.com/TigoS/MultiMap/wiki/License) for details.
 
 ## Author
 
