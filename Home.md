@@ -720,11 +720,11 @@ See [Benchmarks](https://github.com/TigoS/MultiMap/wiki/Benchmarks) for the full
 
 ## Migration Guide
 
-See [MigrationGuide](https://github.com/TigoS/MultiMap/wiki/Migration-Guide) for the full migration guide.
+See [Migration Guide](https://github.com/TigoS/MultiMap/wiki/Migration-Guide) for the full migration guide.
 
 ## Release Notes
 
-See [ReleaseNotes](https://github.com/TigoS/MultiMap/wiki/Release-Notes) for the full version history.
+See [Release Notes](https://github.com/TigoS/MultiMap/wiki/Release-Notes) for the full version history.
 
 ## License
 
